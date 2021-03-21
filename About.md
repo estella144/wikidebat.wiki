@@ -1,1 +1,1 @@
-Please see [[m:Wikidebat]].
+Please see [https://meta.wikimedia.org/wiki/Wikidebat].
