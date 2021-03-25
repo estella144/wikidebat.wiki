@@ -1,1 +1,1 @@
-[[Home]] - [[About]] - [[Roadmap]]
+[[Home]] - [[About]] - [[Roadmap]] - [[Join]]
